@@ -6,7 +6,7 @@ public abstract class DriverManager {
     static WebDriver driver;
     public abstract void setup();
     public abstract void loadProps();
-
+    public abstract void navigateTo(String url);
     String defaultProfile="";
     String browser = "";
     String url="";

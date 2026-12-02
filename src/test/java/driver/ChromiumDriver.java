@@ -1,10 +1,12 @@
 package driver;
 
 import config.ConfigReader;
+import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 
-public class ChromiumDriver extends DriverManager{
+public class ChromiumDriver extends DriverManager {
+
     @Override
     public void setup() {
         ChromeOptions chromeOptions = new ChromeOptions();
@@ -17,6 +19,12 @@ public class ChromiumDriver extends DriverManager{
         ConfigReader.load();
         url = ConfigReader.props.getProperty("url");
         browser = ConfigReader.props.getProperty("browser");
+    }
+
+    @Override
+    public void navigateTo(String url){
         driver.navigate().to(url);
     }
+
+
 }
