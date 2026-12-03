@@ -26,4 +26,46 @@ public class LoginPage {
         loginPageLocator.findContinueShoppingButton();
         loginPageLocator.openContinueShoppingPage();
     }
-}
+
+    public void dismissPopup(){
+        loginPageLocator.findDismissButton();
+        loginPageLocator.clickDismissButton();
+    }
+
+    public void clickSignInButton(){
+        loginPageLocator.findSignInButton();
+        loginPageLocator.clickSigInButton();
+    }
+
+    public void typeMailToEmailField(){
+        loginPageLocator.findEmailField();
+        loginPageLocator.typeEmailToField();
+    }
+
+    public void clickContinueButton(){
+        loginPageLocator.findContButton();
+        loginPageLocator.clickContButton();
+    }
+
+    public boolean verifyErrormessage(){
+        loginPageLocator.findAlertMessage();
+        return loginPageLocator.verifyAlertMessageExisted();
+    }
+
+    public void typeMobileNumberToField(){
+        loginPageLocator.findEmailField();
+        loginPageLocator.typeMobileNumberToField();
+    }
+
+    public boolean verifyMobileAlertMessage(){
+        loginPageLocator.findAlertMessageForMobile();
+        return loginPageLocator.verifyAlertMessageForMobileExisted();
+
+    }
+
+    public boolean verifyAlertMessageEmptyField(){
+        loginPageLocator.findAlertMessageForEmptyField();
+        return loginPageLocator.verifyEmptyFieldAlertExisted();
+    }
+
+    }
